@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block contenido %}
+<h1>Tipos de Cliente</h1>
+
+<a class="btn btn-primary mb-3" href="/tipos/nuevo">Nuevo Tipo</a>
+
+<table class="table table-bordered">
+  <thead class="table-dark">
+    <tr>
+      <th>Código</th>
+      <th>Descripción</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    {% for c, d in tipos %}
+    <tr>
+      <td>{{ c }}</td>
+      <td>{{ d }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+
+{% endblock %}

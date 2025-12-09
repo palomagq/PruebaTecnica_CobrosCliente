@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block contenido %}
+<h1>Resumen Pendiente por Tipo de Cliente</h1>
+
+<table class="table table-bordered">
+<thead class="table-dark">
+  <tr>
+    <th>Tipo de Cliente</th>
+    <th>Importe Total (€)</th>
+  </tr>
+</thead>
+
+<tbody>
+  {% for tipo, total in resumen %}
+  <tr>
+    <td>{{ tipo }}</td>
+    <td>{{ "%.2f"|format(total) }}</td>
+  </tr>
+  {% endfor %}
+</tbody>
+</table>
+
+{% endblock %}

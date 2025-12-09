@@ -1,0 +1,49 @@
+if __name__ == "__main__":
+    
+    print("=== EJER01: Prueba completa del sistema ===")
+
+    # --------------------------------------------------
+    # 1. Crear tipos de cliente
+    # --------------------------------------------------
+    print("\nCreando tipos de cliente...")
+    agregar_tipo_cliente("MAY", "Mayorista")
+    agregar_tipo_cliente("MIN", "Minorista")
+
+    # --------------------------------------------------
+    # 2. Crear clientes
+    # --------------------------------------------------
+    print("\nCreando clientes...")
+    agregar_cliente("Juan Pérez", "MAY")   # cliente 1
+    agregar_cliente("Tienda Pepe", "MIN")  # cliente 2
+
+    # --------------------------------------------------
+    # 3. Crear documentos (se copia el tipo del cliente)
+    # --------------------------------------------------
+    print("\nCreando documentos...")
+    crear_documento(1, "factura", 1500)    # documento 1
+    crear_documento(2, "factura", 300)     # documento 2
+
+    # --------------------------------------------------
+    # 4. Modificar tipo en un documento
+    # --------------------------------------------------
+    print("\nModificando tipo en documento 2...")
+    modificar_tipo_en_documento(2, "MAY")  # ahora documento 2 es MAY
+
+    # --------------------------------------------------
+    # 5. Registrar documentos (crea movimientos)
+    # --------------------------------------------------
+    print("\nRegistrando documentos...")
+    registrar_documento(1)
+    registrar_documento(2)
+
+    # --------------------------------------------------
+    # 6. Modificar tipo en movimiento
+    # --------------------------------------------------
+    print("\nModificando tipo en movimiento 1...")
+    modificar_tipo_en_movimiento(1, "MIN")
+
+    # --------------------------------------------------
+    # 7. Ver informe de importe pendiente por tipo de cliente
+    # --------------------------------------------------
+    print("\nMostrando resumen:")
+    ver_pendiente_por_tipo()

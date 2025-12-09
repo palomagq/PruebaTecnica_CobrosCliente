@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block contenido %}
+<h1>Movimientos de Cliente</h1>
+
+<table class="table table-bordered">
+<thead class="table-dark">
+  <tr>
+    <th>ID</th>
+    <th>Documento</th>
+    <th>Tipo Cliente</th>
+    <th>Importe Pendiente</th>
+  </tr>
+</thead>
+
+<tbody>
+  {% for m in movs %}
+  <tr>
+    <td>{{ m.id }}</td>
+    <td>{{ m.id_documento }}</td>
+    <td>{{ m.tipo_cliente }}</td>
+    <td>{{ m.importe }}</td>
+  </tr>
+  {% endfor %}
+</tbody>
+</table>
+
+{% endblock %}

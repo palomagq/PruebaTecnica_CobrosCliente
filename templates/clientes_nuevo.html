@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block contenido %}
+<h2>Nuevo Cliente</h2>
+
+<form method="POST">
+  <div class="mb-3">
+    <label class="form-label">Nombre</label>
+    <input class="form-control" name="nombre" required>
+  </div>
+
+  <div class="mb-3">
+    <label class="form-label">Tipo de Cliente</label>
+    <select class="form-control" name="tipo_cliente" required>
+      {% for codigo, desc in tipos %}
+      <option value="{{ codigo }}">{{ codigo }} - {{ desc }}</option>
+      {% endfor %}
+    </select>
+  </div>
+
+  <button class="btn btn-success">Guardar</button>
+</form>
+
+{% endblock %}
